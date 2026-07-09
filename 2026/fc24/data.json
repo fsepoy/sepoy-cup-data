@@ -126,11 +126,11 @@
     {
       "id": "SF2",
       "stage": "semi",
-      "home": "TBD",
-      "away": "TBD",
+      "home": "argentina",
+      "away": "croatia",
       "date": null,
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 1,
+      "awayScore": 3
     },
     {
       "id": "3PL",
