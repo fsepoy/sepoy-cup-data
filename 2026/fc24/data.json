@@ -144,11 +144,11 @@
     {
       "id": "FIN",
       "stage": "final",
-      "home": "TBD",
-      "away": "TBD",
+      "home": "belgium",
+      "away": "croatia",
       "date": null,
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 0,
+      "awayScore": 5
     }
   ],
   "champion": null
