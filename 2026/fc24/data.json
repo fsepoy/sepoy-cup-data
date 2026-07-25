@@ -135,11 +135,11 @@
     {
       "id": "3PL",
       "stage": "third",
-      "home": "TBD",
-      "away": "TBD",
+      "home": "france",
+      "away": "argentina",
       "date": null,
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 4,
+      "awayScore": 0
     },
     {
       "id": "FIN",
