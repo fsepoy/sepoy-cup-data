@@ -147,8 +147,8 @@
       "home": "belgium",
       "away": "croatia",
       "date": null,
-      "homeScore": 0,
-      "awayScore": 5
+      "homeScore": 5,
+      "awayScore": 0
     }
   ],
   "champion": null
