@@ -1,0 +1,17 @@
+{
+  "current": 2,
+  "editions": [
+    {
+      "edition": 1,
+      "label": "Summer 2026",
+      "champion": "Belgium",
+      "path": "2026/fc24/summer-2026-data.json"
+    },
+    {
+      "edition": 2,
+      "label": "Winter 2026",
+      "champion": null,
+      "path": "2026/fc26/winter-2026-data.json"
+    }
+  ]
+}
