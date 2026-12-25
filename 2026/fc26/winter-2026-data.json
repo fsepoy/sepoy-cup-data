@@ -73,8 +73,10 @@
       "home": "england",
       "away": "germany",
       "date": null,
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 3,
+      "awayScore": 1,
+      "homePens": null,
+      "awayPens": null
     },
     {
       "id": "GA3",
